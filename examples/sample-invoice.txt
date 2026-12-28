@@ -1,0 +1,12 @@
+INVOICE INV-2026-0142
+From: Talleres Garcia SL, Sevilla
+Date: 2026-02-03
+Currency: EUR
+
+Items:
+- 2 x Brake pad set @ 45.00 = 90.00
+- 1 x Oil filter @ 12.50 = 12.50
+
+Subtotal: 102.50
+VAT (21%): 21.53
+Total: 124.03
