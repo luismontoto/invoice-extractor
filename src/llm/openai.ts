@@ -1,5 +1,7 @@
 import type { LlmClient } from '../domain/extract.js';
 
+export const PROMPT_VERSION = 'v1';
+
 const SYSTEM_PROMPT = `You extract structured invoice data from raw text.
 Return ONLY a JSON object with exactly these fields:
 - invoiceNumber: string

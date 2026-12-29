@@ -63,7 +63,7 @@ One green checkmark is not evidence. All three must pass.
 - [x] Fake client + discriminating test set (~24)
 - [x] Real OpenAI-compatible client + CLI
 - [ ] Grow test set to 50+ (more currencies, multi-page, credit notes, missing fields)
-- [ ] Eval harness: score real model output, before/after report
+- [x] Eval harness scaffold (`npm run eval`, `npm run eval:compare`) — grow corpus to 50
 - [ ] PDF input (pdf-parse) → same domain
 - [ ] Tracing + cost logging
 
