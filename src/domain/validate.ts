@@ -16,9 +16,11 @@ export interface Issue {
 	path?: string;
 }
 
-const EPS = 0.01;
 const round2 = (n: number): number => Math.round(n * 100) / 100;
-const eq = (a: number, b: number): boolean => Math.abs(round2(a) - round2(b)) <= EPS;
+// Compare money in integer cents to avoid float noise at the tolerance boundary
+// (e.g. 121.01 - 121 === 0.010000000000005116 in IEEE-754). 1 cent of tolerance.
+const cents = (n: number): number => Math.round(n * 100);
+const eq = (a: number, b: number): boolean => Math.abs(cents(a) - cents(b)) <= 1;
 
 /**
  * Business rules the schema cannot express: the money must add up.
